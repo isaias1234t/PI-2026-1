@@ -1,0 +1,2 @@
+Se os produtos não aparecerem ao subir o projeto com docker-compose up, entre no console do navegador (f12 e vá em console) e digite: localStorage.clear() 
+Após, recarregue a página.
