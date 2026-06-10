@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+body {
+  background: #300000;
+  color: rgb(233, 233, 233);
+}
+
+.gold {
+  color: #f3ef00;
+}
+
+.card {
+  background: #350101;
+  border: 1px solid #ffffff;
+}
+
+.btn-gold {
+  background: #eeff00;
+  color: rgb(0, 0, 0);
+  transition: 0.3s;
+}
+
+.btn-gold:hover {
+  background: #fdf900;
+}
+
+.input-dark {
+  background: #ffffff;
+  border: 1px solid #ffffff;
+  color: rgb(0, 0, 0);
+}
